@@ -1,0 +1,6 @@
+{
+  "name": "meu-codex",
+  "version": "2026.12.2",
+  "description": "Monta ou atualiza o Codex para trabalhar por projetos, com regras, memoria, abertura, fechamento e protecoes, numa invocacao da skill montar.",
+  "skills": "./skills/"
+}

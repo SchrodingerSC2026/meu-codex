@@ -1,0 +1,20 @@
+{
+  "name": "meu-codex",
+  "interface": {
+    "displayName": "Meu Codex"
+  },
+  "plugins": [
+    {
+      "name": "meu-codex",
+      "source": {
+        "source": "local",
+        "path": "./plugins/meu-codex"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
